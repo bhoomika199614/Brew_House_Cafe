@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Cafe Mini Hall Booking</title>
+
+<link href="C:\xampp\htdocs\cafe\730dfe3939fa4f5fdb87b1413575d133.jpg" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:
+linear-gradient(rgba(255,255,255,0.85),
+rgba(255,255,255,0.85)),
+url('https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1600&q=80' );
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.55),
+rgba(0,0,0,.55)),
+url('https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.hero-content h1{
+font-size:60px;
+margin-bottom:15px;
+}
+
+.hero-content p{
+font-size:20px;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:15px 35px;
+background:#ff9800;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+/* SECTION */
+
+section{
+padding:70px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+color:black;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:20px;
+transition:.4s;
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* HALL DETAILS */
+
+.details{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+/* FORM */
+
+.booking-box{
+background:
+linear-gradient(135deg,#ffffff,#f3f3f3);
+padding:40px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.form-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+input,
+select,
+textarea{
+width:100%;
+padding:15px;
+border:none;
+border-radius:12px;
+background:#f5f5f5;
+font-size:15px;
+}
+
+textarea{
+height:120px;
+resize:none;
+}
+
+.full{
+grid-column:span 2;
+}
+
+.summary{
+margin-top:30px;
+padding:25px;
+background:#fff8e7;
+border-radius:15px;
+}
+
+.summary h2{
+margin-bottom:15px;
+}
+
+.total{
+font-size:35px;
+color:#ff6f00;
+font-weight:bold;
+}
+
+.book-btn{
+width:100%;
+padding:16px;
+margin-top:25px;
+background:#ff9800;
+border:none;
+color:white;
+font-size:18px;
+font-weight:bold;
+border-radius:15px;
+cursor:pointer;
+}
+
+.book-btn:hover{
+background:#e68900;
+}
+
+/* FOOTER */
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+/* ANIMATION */
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0);}
+}
+
+.card{
+animation:float 4s infinite;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:40px;
+}
+
+.form-grid{
+grid-template-columns:1fr;
+}
+
+.full{
+grid-column:span 1;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1 style="color:white; font-size:50px; font-weight:bold;">
+    Elite Cafe Mini Hall
+</h1>
+
+<p style="color:white; font-size:20px;">
+    Perfect Venue for Birthday, Anniversary & Small Events
+</p>
+<a href="#booking" class="btn">Book Now</a>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section>
+
+<h2 class="section-title">Hall Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1519167758481-83f29c9f6a6e?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=900&q=80">
+
+</div>
+
+</section>
+
+<!-- DETAILS -->
+
+<section>
+
+<h2 class="section-title">Hall Features</h2>
+
+<div class="details">
+
+<div class="card">
+<h3>Capacity</h3>
+<p>Up To 20 Guests</p>
+</div>
+
+<div class="card">
+<h3>Decoration</h3>
+<p>Birthday & Anniversary Setup</p>
+</div>
+
+<div class="card">
+<h3>Food Service</h3>
+<p>Premium Cafe Menu</p>
+</div>
+
+<div class="card">
+<h3>Music System</h3>
+<p>Bluetooth Sound System</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- BOOKING -->
+
+<section id="booking">
+
+<h2 class="section-title">Book Mini Hall</h2>
+
+<div class="booking-box">
+
+<form action="book_hall.php" method="POST">
+
+<div class="form-grid">
+
+<input type="text" name="customer_name" placeholder="Customer Name" required>
+
+<input type="tel"    name="phone" placeholder="Phone Number" required>
+
+<input type="email"  name="email" placeholder="Email Address" required>
+
+<input type="date" required>
+
+<select  name="event_type" id="guests">
+
+<option value="5">5 Guests</option>
+<option value="10">10 Guests</option>
+<option value="15">15 Guests</option>
+<option value="20">20 Guests</option>
+
+</select>
+
+<select name="event_type" id="event">
+
+<option>Birthday Party</option>
+<option>Anniversary</option>
+
+<option>Corporate Meeting</option>
+
+</select>
+
+<select name="food_package" id="food">
+
+<option value="0">No Food</option>
+<option value="200">Silver Package ₹200/Person</option>
+<option value="350">Gold Package ₹350/Person</option>
+<option value="500">Premium Package ₹500/Person</option>
+
+</select>
+
+<select name="cake_package" id="cake">
+
+<option value="0">No Cake</option>
+<option value="500">1 KG Cake ₹500</option>
+<option value="1000">2 KG Cake ₹1000</option>
+<option value="1500">3 KG Cake ₹1500</option>
+
+</select>
+
+<select   name="decoration" id="decor">
+
+<option value="0">Basic Decoration</option>
+<option value="1000">Balloon Decoration ₹1000</option>
+<option value="2500">Premium Decoration ₹2500</option>
+
+</select>
+
+<textarea class="full"  name="special_request" placeholder="Special Request"></textarea>
+
+</div>
+
+<div class="summary">
+    <h2>Booking Summary</h2>
+
+    <p>Hall Rent: ₹2000</p>
+
+    <p>Food Cost: <span id="foodCost">₹0</span></p>
+
+    <p>Cake Cost: <span id="cakeCost">₹0</span></p>
+
+    <p>Decoration Cost: <span id="decorCost">₹0</span></p>
+
+    <hr>
+
+    <p>Total Amount:</p>
+
+    <div class="total"    name="total_amount"  id="totalPrice">₹2000</div>
+</div>
+
+<button class="book-btn" type="submit">
+Reserve Hall
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Brew Mini Hall Reservation System</p>
+
+</footer>
+
+<script>
+
+let guests=document.getElementById("guests");
+let food=document.getElementById("food");
+let cake=document.getElementById("cake");
+let decor=document.getElementById("decor");
+
+function calculatePrice(){
+
+let hallRent=2000;
+
+let guestCount=parseInt(guests.value);
+
+let foodPrice=parseInt(food.value);
+
+let cakePrice=parseInt(cake.value);
+
+let decorPrice=parseInt(decor.value);
+
+let total=
+hallRent+
+(guestCount*foodPrice)+
+cakePrice+
+decorPrice;
+
+document.getElementById("totalPrice").innerHTML="₹"+total;
+
+}
+
+guests.addEventListener("change",calculatePrice);
+food.addEventListener("change",calculatePrice);
+cake.addEventListener("change",calculatePrice);
+decor.addEventListener("change",calculatePrice);
+
+calculatePrice();
+
+</script>
+
+<script>
+
+const hallRent = 2000;
+
+function calculateTotal(){
+
+    let guests = parseInt(document.getElementById("guests").value);
+    let food = parseInt(document.getElementById("food").value);
+    let cake = parseInt(document.getElementById("cake").value);
+    let decor = parseInt(document.getElementById("decor").value);
+
+    let foodCost = guests * food;
+
+    let total = hallRent + foodCost + cake + decor;
+   document.getElementById("hiddenTotal").value = total;
+    document.getElementById("foodCost").innerHTML = "₹" + foodCost;
+    document.getElementById("cakeCost").innerHTML = "₹" + cake;
+    document.getElementById("decorCost").innerHTML = "₹" + decor;
+    document.getElementById("totalPrice").innerHTML = "₹" + total;
+}
+
+document.getElementById("guests").addEventListener("change", calculateTotal);
+document.getElementById("food").addEventListener("change", calculateTotal);
+document.getElementById("cake").addEventListener("change", calculateTotal);
+document.getElementById("decor").addEventListener("change", calculateTotal);
+
+calculateTotal();
+
+</script>
+</body>
+</html>

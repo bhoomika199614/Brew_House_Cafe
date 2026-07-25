@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reserve a Table | Brew House Café</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'DM Sans',sans-serif;
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(15,10,8,.75),rgba(15,10,8,.75)),
+    url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.container{
+    width:100%;
+    max-width:1100px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:25px;
+    overflow:hidden;
+    animation:fadeUp 1s ease;
+    box-shadow:0 20px 50px rgba(0,0,0,.4);
+}
+
+.left{
+    padding:60px;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.left h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.left span{
+    color:#c8893a;
+}
+
+.left p{
+    color:#ddd;
+    line-height:1.8;
+    font-size:1rem;
+}
+
+.right{
+    background:rgba(255,255,255,.05);
+    padding:50px;
+}
+
+.form-title{
+    color:white;
+    font-size:2rem;
+    margin-bottom:25px;
+    font-family:'Cormorant Garamond',serif;
+}
+
+.input-box{
+    margin-bottom:18px;
+}
+
+.input-box input,
+.input-box select,
+.input-box textarea{
+    width:100%;
+    padding:14px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    background:rgba(255,255,255,.12);
+    color:white;
+    font-size:15px;
+}
+
+.input-box textarea{
+    resize:none;
+    height:110px;
+}
+
+.input-box input:focus,
+.input-box select:focus,
+.input-box textarea:focus{
+    box-shadow:0 0 15px rgba(200,137,58,.7);
+}
+
+input::placeholder,
+textarea::placeholder{
+    color:#ddd;
+}
+
+.btn{
+    width:100%;
+    border:none;
+    background:#c8893a;
+    color:white;
+    padding:15px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px rgba(200,137,58,.5);
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:900px){
+
+.container{
+    grid-template-columns:1fr;
+}
+
+.left{
+    padding:40px;
+}
+
+.left h1{
+    font-size:3rem;
+}
+
+.right{
+    padding:30px;
+}
+}
+
+
+
+select[name="table_type"]{
+    width:100%;
+    padding:15px 20px;
+    border:none;
+    border-radius:15px;
+    background:#fff;
+    font-size:16px;
+
+    box-shadow:
+        0 0 10px rgba(212,175,55,.2),
+        0 0 20px rgba(212,175,55,.1);
+
+    transition:0.4s;
+}
+
+select[name="table_type"]:focus{
+    box-shadow:
+        0 0 15px rgba(212,175,55,.5),
+        0 0 30px rgba(212,175,55,.3);
+
+    transform:translateY(-2px);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="left">
+    <h1>Reserve <span>Your Table</span></h1>
+
+```
+<p>
+    Experience handcrafted coffee, gourmet bites,
+    and a warm atmosphere at Brew House Café.
+    Reserve your table in advance and enjoy a
+    memorable café experience with family and friends.
+</p>
+```
+
+</div>
+
+<div class="right">
+
+```
+<h2 class="form-title">Book a Table</h2>
+
+<form action="reservation.php" method="POST">
+
+    <div class="input-box">
+        <input type="text"
+               name="name"
+               placeholder="Full Name"
+               required>
+    </div>
+
+    <div class="input-box">
+        <input type="email"
+               name="email"
+               placeholder="Email Address"
+               required>
+    </div>
+
+    <div class="input-box">
+        <input type="text"
+               name="phone"
+               placeholder="Phone Number"
+               required>
+    </div>
+
+    <div class="input-box">
+        <input type="date"
+               name="date"
+               required>
+    </div>
+
+    <div class="input-box">
+        <input type="time"
+               name="time"
+               required>
+    </div>
+
+    <div class="input-box">
+        <select name="guests" required>
+            <option value="">Number of Guests</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8+</option>
+        </select>
+    </div>
+    <select name="table_type">
+    <option>Standard Table (₹100 Advance)</option>
+    <option>Premium Table (₹200 Advance)</option>
+</select>
+
+
+    <div class="input-box">
+        <textarea
+        name="message"
+        placeholder="Special Request (Optional)"></textarea>
+    </div>
+
+    <button class="btn"
+            type="submit"
+            name="reserve">
+        Reserve Table
+    </button>
+
+</form>
+```
+
+</div>
+
+</div>
+
+</body>
+</html>
